@@ -162,3 +162,5 @@ def drummachine(f):
             .reverse()
             .translate(0, 100)
             .ch(phototype(f.a.r, cut=190, cutw=8))))
+
+release = drummachine.export("h264", loops=8)
